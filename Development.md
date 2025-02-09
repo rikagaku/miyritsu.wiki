@@ -2,7 +2,7 @@
 
 ```bash
 cd /tmp
-git clone -b develop https://github.com/Fhany-Server/ifhany.git
+git clone -b develop https://github.com/rikagaku/miyritsu.git
 cd ifhany
 $VISUAL .env
 ```
@@ -26,7 +26,7 @@ So, you can run she!
 yarn dev
 ```
 
-This command will start ifhany in two containers: ifhany_app (for nodejs) and ifhany_db (for mongodb). That's all you need.
+This command will start miyritsu in two containers: ifhany_app (for nodejs) and ifhany_db (for mongodb). That's all you need.
 Open another terminal and use `docker restart ifhany_app` if the code changes. If you want to clean up the db, close everything and use `docker rm ifhany_db` and then `yarn dev`.
 
 
