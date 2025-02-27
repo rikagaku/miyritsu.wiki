@@ -1,5 +1,5 @@
 ## NOTICE
-Rikagaku is now focusing on fypm (our main product, a productivity manager). Until its development becomes stable and sustainable, miyritsu is paused. We will probably make changes here when we need it on [our support server](https://discord.com/invite/XqAakRawbA), but this is a plan for the future!
+Rikagaku is now focusing on Maya (our main product, a productivity manager). Until its development becomes stable and sustainable, miyritsu is paused. We will probably make changes here when we need it on [our support server](https://discord.com/invite/XqAakRawbA), but this is a plan for the future!
 
 Also, the development stopped right in the middle of a general refactoring. This is a hobbyist project and completely open source, so we have ZERO financial return from it. That said, we will no longer be using DiscordJS and Typescript for our own convenience and motivation, all new features will be built in Rust. If you are a DJS developer and still want to contribute, use the code from [this commit](https://github.com/rikagaku/miyritsu/commit/4fbc098c20c0d3b6608d6b5b575bdbe3ec0c8755) back in your fork.
 
